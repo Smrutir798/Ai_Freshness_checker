@@ -1,0 +1,472 @@
+[
+  {
+    "id": "mljgfdcq8x1re",
+    "timestamp": "2026-02-12T12:48:07.514Z",
+    "filename": "Screenshot 2026-02-11 192919.png",
+    "fileSize": 179383,
+    "result": {
+      "food_items": [
+        {
+          "food_type": "Banana",
+          "freshness_score": 60,
+          "class": "Slightly Spoiled",
+          "confidence": 85,
+          "reasons": [
+            "Brown spots on the skin",
+            "Slightly soft texture",
+            "Color indicates ripeness"
+          ],
+          "estimated_remaining_shelf_life": "1-2 days",
+          "storage_recommendation": "Store at room temperature or refrigerate to slow further ripening",
+          "nutrition": {
+            "calories": "89",
+            "protein": "1.1",
+            "carbs": "23",
+            "fat": "0.3",
+            "fiber": "2.6",
+            "vitamins": [
+              "Vitamin C",
+              "Vitamin B6",
+              "Potassium"
+            ],
+            "health_benefits": [
+              "Good source of energy",
+              "Supports digestive health"
+            ]
+          },
+          "recipes": [
+            {
+              "name": "Banana Smoothie",
+              "difficulty": "Easy",
+              "time": "10 mins",
+              "description": "Blend ripe bananas with yogurt and a splash of milk for a refreshing smoothie."
+            },
+            {
+              "name": "Banana Bread",
+              "difficulty": "Medium",
+              "time": "1 hour",
+              "description": "Mash overripe bananas and mix with flour, sugar, and eggs to bake a delicious bread."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "mljg44nryzetl",
+    "timestamp": "2026-02-12T12:39:23.031Z",
+    "filename": "Screenshot 2026-02-11 192919.png",
+    "fileSize": 179383,
+    "result": {
+      "food_items": [
+        {
+          "food_type": "Banana",
+          "freshness_score": 60,
+          "class": "Slightly Spoiled",
+          "confidence": 85,
+          "reasons": [
+            "Brown spots on the skin",
+            "Slightly soft texture",
+            "No visible mold"
+          ],
+          "estimated_remaining_shelf_life": "1-2 days",
+          "storage_recommendation": "Store at room temperature",
+          "nutrition": {
+            "calories": "89",
+            "protein": "1.1",
+            "carbs": "23",
+            "fat": "0.3",
+            "fiber": "2.6",
+            "vitamins": [
+              "Vitamin C",
+              "Vitamin B6",
+              "Potassium"
+            ],
+            "health_benefits": [
+              "Supports digestive health",
+              "Provides quick energy"
+            ]
+          },
+          "recipes": [
+            {
+              "name": "Banana Smoothie",
+              "difficulty": "Easy",
+              "time": "5 mins",
+              "description": "Blend banana with yogurt and honey for a quick smoothie."
+            },
+            {
+              "name": "Banana Pancakes",
+              "difficulty": "Medium",
+              "time": "15 mins",
+              "description": "Mash banana and mix with flour and eggs to make pancakes."
+            },
+            {
+              "name": "Banana Bread",
+              "difficulty": "Medium",
+              "time": "1 hour",
+              "description": "Use overripe bananas to make a moist and delicious banana bread."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "mlie1dl32ufo2",
+    "timestamp": "2026-02-11T18:53:29.223Z",
+    "filename": "Screenshot 2026-02-12 002313.png",
+    "fileSize": 316474,
+    "result": {
+      "food_items": [
+        {
+          "food_type": "Tomato",
+          "freshness_score": 95,
+          "class": "Fresh",
+          "confidence": 90,
+          "reasons": [
+            "Bright red color",
+            "Firm texture",
+            "No visible bruising or blemishes"
+          ],
+          "estimated_remaining_shelf_life": "5-7 days",
+          "storage_recommendation": "Store at room temperature away from direct sunlight",
+          "nutrition": {
+            "calories": "18",
+            "protein": "0.9",
+            "carbs": "3.9",
+            "fat": "0.2",
+            "fiber": "1.2",
+            "vitamins": [
+              "Vitamin C",
+              "Vitamin K",
+              "Vitamin A"
+            ],
+            "health_benefits": [
+              "Rich in antioxidants",
+              "Supports heart health"
+            ]
+          },
+          "recipes": [
+            {
+              "name": "Caprese Salad",
+              "difficulty": "Easy",
+              "time": "10 mins",
+              "description": "A fresh salad with tomatoes, mozzarella, basil, and balsamic glaze."
+            },
+            {
+              "name": "Tomato Salsa",
+              "difficulty": "Easy",
+              "time": "15 mins",
+              "description": "A zesty salsa made with diced tomatoes, onions, cilantro, and lime juice."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "mlie0n3b8ep2k",
+    "timestamp": "2026-02-11T18:52:54.887Z",
+    "filename": "Screenshot 2026-02-11 192919.png",
+    "fileSize": 179383,
+    "result": {
+      "food_items": [
+        {
+          "food_type": "Banana",
+          "freshness_score": 60,
+          "class": "Slightly Spoiled",
+          "confidence": 85,
+          "reasons": [
+            "Brown spots on the skin",
+            "Slightly soft texture",
+            "Color indicates ripeness"
+          ],
+          "estimated_remaining_shelf_life": "1-2 days",
+          "storage_recommendation": "Store at room temperature",
+          "nutrition": {
+            "calories": "89",
+            "protein": "1.1",
+            "carbs": "23",
+            "fat": "0.3",
+            "fiber": "2.6",
+            "vitamins": [
+              "Vitamin B6",
+              "Vitamin C"
+            ],
+            "health_benefits": [
+              "Good source of potassium",
+              "Supports digestive health"
+            ]
+          },
+          "recipes": [
+            {
+              "name": "Banana Smoothie",
+              "difficulty": "Easy",
+              "time": "5 mins",
+              "description": "Blend banana with yogurt and milk for a quick smoothie."
+            },
+            {
+              "name": "Banana Pancakes",
+              "difficulty": "Medium",
+              "time": "15 mins",
+              "description": "Mash banana and mix with pancake batter for a sweet twist."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "mlidy2f05rlg8",
+    "timestamp": "2026-02-11T18:50:54.780Z",
+    "filename": "Screenshot 2026-02-11 154211.png",
+    "fileSize": 278868,
+    "result": {
+      "food_items": [
+        {
+          "food_type": "Apple",
+          "freshness_score": 20,
+          "class": "Spoiled",
+          "confidence": 90,
+          "reasons": [
+            "Visible mold on the surface",
+            "Wrinkled and dried skin",
+            "Discoloration and soft spots"
+          ],
+          "estimated_remaining_shelf_life": "0 days",
+          "storage_recommendation": "Dispose immediately",
+          "nutrition": {
+            "calories": "52",
+            "protein": "0.3",
+            "carbs": "14",
+            "fat": "0.2",
+            "fiber": "2.4",
+            "vitamins": [
+              "Vitamin C",
+              "Vitamin A"
+            ],
+            "health_benefits": [
+              "Supports heart health",
+              "Aids digestion"
+            ]
+          },
+          "recipes": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "mlidxpn3ohsx8",
+    "timestamp": "2026-02-11T18:50:38.223Z",
+    "filename": "capture-1770835832991.jpg",
+    "fileSize": 51642,
+    "result": {
+      "food_items": []
+    }
+  },
+  {
+    "id": "mlidwothgulvh",
+    "timestamp": "2026-02-11T18:49:50.501Z",
+    "filename": "Screenshot 2026-02-11 154656.png",
+    "fileSize": 517223,
+    "result": {
+      "food_items": [
+        {
+          "food_type": "Mango",
+          "freshness_score": 90,
+          "class": "Fresh",
+          "confidence": 95,
+          "reasons": [
+            "Bright color",
+            "Smooth texture",
+            "No visible bruising or mold",
+            "Moisture on the surface indicating freshness"
+          ],
+          "estimated_remaining_shelf_life": "5-7 days",
+          "storage_recommendation": "Refrigerate at 4°C",
+          "nutrition": {
+            "calories": "60",
+            "protein": "0.8",
+            "carbs": "15",
+            "fat": "0.4",
+            "fiber": "1.6",
+            "vitamins": [
+              "Vitamin A",
+              "Vitamin C",
+              "Vitamin E"
+            ],
+            "health_benefits": [
+              "Boosts immune system",
+              "Improves digestion"
+            ]
+          },
+          "recipes": [
+            {
+              "name": "Mango Smoothie",
+              "difficulty": "Easy",
+              "time": "10 mins",
+              "description": "Blend fresh mango with yogurt and a splash of orange juice for a refreshing smoothie."
+            },
+            {
+              "name": "Mango Salsa",
+              "difficulty": "Medium",
+              "time": "15 mins",
+              "description": "Combine diced mango with red onion, cilantro, lime juice, and jalapeño for a zesty salsa."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "mlidtba65hp6g",
+    "timestamp": "2026-02-11T18:47:12.990Z",
+    "filename": "Screenshot 2026-02-11 192919.png",
+    "fileSize": 179383,
+    "result": {
+      "food_items": [
+        {
+          "food_type": "Banana",
+          "freshness_score": 65,
+          "class": "Slightly Spoiled",
+          "confidence": 85,
+          "reasons": [
+            "Brown spots on the skin",
+            "Slightly soft texture",
+            "Color is mostly yellow"
+          ],
+          "estimated_remaining_shelf_life": "1-2 days",
+          "storage_recommendation": "Store at room temperature or refrigerate to slow ripening",
+          "nutrition": {
+            "calories": "89",
+            "protein": "1.1",
+            "carbs": "23",
+            "fat": "0.3",
+            "fiber": "2.6",
+            "vitamins": [
+              "Vitamin C",
+              "Vitamin B6",
+              "Potassium"
+            ],
+            "health_benefits": [
+              "Supports heart health",
+              "Aids digestion"
+            ]
+          },
+          "recipes": [
+            {
+              "name": "Banana Smoothie",
+              "difficulty": "Easy",
+              "time": "10 mins",
+              "description": "Blend banana with yogurt and a splash of milk for a quick smoothie."
+            },
+            {
+              "name": "Banana Pancakes",
+              "difficulty": "Medium",
+              "time": "20 mins",
+              "description": "Mash banana and mix with pancake batter for a sweet twist."
+            },
+            {
+              "name": "Banana Bread",
+              "difficulty": "Medium",
+              "time": "1 hour",
+              "description": "Use overripe bananas to make a moist and delicious banana bread."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "mlibpcu5ygr0g",
+    "timestamp": "2026-02-11T17:48:09.149Z",
+    "filename": "Screenshot 2026-02-11 154211.png",
+    "fileSize": 278868,
+    "result": {
+      "food_items": [
+        {
+          "food_type": "apple",
+          "freshness_score": 20,
+          "class": "Spoiled",
+          "confidence": 90,
+          "reasons": [
+            "visible mold on the surface",
+            "wrinkled and dried skin",
+            "discoloration and soft spots"
+          ],
+          "estimated_remaining_shelf_life": "0 days",
+          "storage_recommendation": "Dispose of immediately"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mlibp15epwt0d",
+    "timestamp": "2026-02-11T17:47:54.002Z",
+    "filename": "Screenshot 2026-02-11 154211.png",
+    "fileSize": 278868,
+    "result": {
+      "food_items": [
+        {
+          "food_type": "apple",
+          "freshness_score": 20,
+          "class": "Spoiled",
+          "confidence": 90,
+          "reasons": [
+            "visible mold",
+            "wrinkled skin",
+            "discoloration",
+            "soft texture"
+          ],
+          "estimated_remaining_shelf_life": "0 days",
+          "storage_recommendation": "Discard immediately"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mlibo59guw6ts",
+    "timestamp": "2026-02-11T17:47:12.676Z",
+    "filename": "Screenshot 2026-02-11 192919.png",
+    "fileSize": 179383,
+    "result": {
+      "food_items": [
+        {
+          "food_type": "banana",
+          "freshness_score": 65,
+          "class": "Slightly Spoiled",
+          "confidence": 85,
+          "reasons": [
+            "brown spots on the skin",
+            "slightly overripe appearance"
+          ],
+          "estimated_remaining_shelf_life": "1-2 days",
+          "storage_recommendation": "Store at room temperature"
+        }
+      ]
+    }
+  },
+  {
+    "id": "mli3kotesh02n",
+    "timestamp": "2026-02-11T14:00:34.466Z",
+    "filename": "Screenshot 2026-02-11 192919.png",
+    "fileSize": 179383,
+    "result": {
+      "food_items": [
+        {
+          "food_type": "banana",
+          "freshness_score": 65,
+          "class": "Slightly Spoiled",
+          "confidence": 85,
+          "reasons": [
+            "brown spots on the skin",
+            "slightly soft texture",
+            "no visible mold"
+          ],
+          "estimated_remaining_shelf_life": "1-2 days",
+          "storage_recommendation": "Store at room temperature"
+        }
+      ]
+    }
+  }
+]
